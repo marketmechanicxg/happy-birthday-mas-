@@ -14,8 +14,8 @@
 const playlist = [
   {
     id:        'song1',
-    title:     'Bernaung',
-    artist:    'Feby Putri',
+    title:     'Semua Aku Dirayakan',
+    artist:    'Nadin Amizah',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
     startTime: 0,       // seconds — where playback begins
